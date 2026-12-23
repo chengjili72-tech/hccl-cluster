@@ -1,0 +1,19 @@
+{
+    "hosts": [
+        "192.0.2.1",
+        "192.0.2.2",
+        "192.0.2.3",
+        "192.0.2.4"
+    ],
+    "image": "ascend-hccl:example",
+    "pull": false,
+    "name": "hccl-bench",
+    "port": 22332,
+    "ssh_port": 22,
+    "interface": "bond1",
+    "ppn": 16,
+    "mpi_dir": "/usr/local/mpich-3.2.1",
+    "skip_hrn": false,
+    "runtime": "/usr/local/Ascend/Ascend-Docker-Runtime/ascend-docker-runtime",
+    "command": "mpirun -f hostfile -n 64 ./bin/alltoall_test -p 16 -b 1G -e 1G -f 2 -a aicpu_ts"
+}

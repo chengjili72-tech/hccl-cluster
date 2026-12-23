@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+runs/
+*.tar.gz
+*.local
+.ruff_cache/
+
+hccl.json
+.aws/
+.codex/
+.agents/
